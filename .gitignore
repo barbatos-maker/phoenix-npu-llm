@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+# data that lives in PHOENIX_NPU_LLM_HOME (or in the repository when PHOENIX_NPU_LLM_HOME is not set)
+models/
+results/
+logs/
+bench/
+cache/
+llama.cpp/
+# written next to the scripts by fam_synth.py and gen_fit.py --shapes
+src/synth/
+src/shapes/
+*.npz
+*.o
+# local paths
+scripts/env.cmd

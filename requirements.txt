@@ -1,0 +1,11 @@
+# The engine runs inside mlir-aie's Python environment ("ironenv", created by utils/iron_setup.py, docs/setup.md).
+# Versions used for the published results:
+#   mlir_aie   1.4.6.dev66+ga1fd967   (installed by iron_setup.py at mlir-aie commit a1fd967)
+#   llvm-aie   22.0.0.2026102001      (Peano, installed by iron_setup.py)
+#   pyxrt                             (from the XRT 2.21 Windows SDK, on PYTHONPATH through iron_env.cmd)
+# Added on top of ironenv:
+numpy==2.5.5
+ml_dtypes==0.7.0
+# CPU build: pip install torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+transformers==5.24.0
