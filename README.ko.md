@@ -102,4 +102,4 @@ CLI 옵션, 튜닝 노브, 서버 설정 상세: [docs/usage.md](docs/usage.md).
 ## 라이선스
 
 Apache-2.0 WITH LLVM-exception ([LICENSE](LICENSE)) — 제3자 고지는 [NOTICE.md](NOTICE.md) 참고.  
-코드와 문서는 저장소 소유자가 Claude(Anthropic)와 함께 작성했습니다.
+코드와 문서는 저장소 소유자가 Claude(Anthropic) 및 Gemini / Antigravity(Google DeepMind)와 함께 작성했습니다.

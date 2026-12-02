@@ -102,4 +102,4 @@ CLI benchmarks, tuning knobs, and server options: [docs/usage.md](docs/usage.md)
 ## License
 
 Apache-2.0 WITH LLVM-exception ([LICENSE](LICENSE)) — third-party attributions in [NOTICE.md](NOTICE.md).  
-Code and docs were written by the repository owner together with Claude (Anthropic).
+Code and docs were written by the repository owner together with Claude (Anthropic) and Gemini / Antigravity (Google DeepMind).
